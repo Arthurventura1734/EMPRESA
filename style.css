@@ -1,0 +1,24 @@
+img{
+    width: 500px;
+    margin-left: 700px;
+}
+.Historia{
+    background-color: rgb(26, 1, 138);
+    font-family: Arial, Helvetica, sans-serif;
+    color: rgb(255, 255, 255);
+    max-width: 900px;
+    margin-left: 500px;
+    font-size: 20px;
+    text-align: center;
+    border-radius: 10px;
+    padding: 20px;
+    
+}
+body{
+    background-color: rgb(136, 136, 255);
+}
+strong{
+    background-color: rgb(54, 0, 126);
+    border-radius: 10px;
+    max-width: 1009px;
+}
